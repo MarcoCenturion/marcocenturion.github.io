@@ -1053,7 +1053,7 @@ Afortunadamente para la literatura, los éxodos prometen nuevos motivos como los
 
 > Nada obtiveram, era sem jeito, Vadinho desertara para sempre do Carnaval da Bahia. --Dona Flor e Seus Dois Maridos --Jorge Amado.
 
-**Fascinar**  *Lat. fascinare, encantar, hechizar*.  Fascis es un manojo.   Los fasces eran comunes en la simbología de la república romana, los portaban los lictores, especie de cortejo de los cónsules, estaba compuesto por un hacha envuelta el varas atadas.  Las varas atadas simbolizaban la unión y el hacha la fuerza, de allí la consigna *la unión hace la fuerza*.  De aquí provienen fascículo, haz y fascismo. 
+**Fascinar**  *Lat. fascinare, encantar, hechizar*.  Fascis es un manojo.   Los fasces eran comunes en la simbología de la república romana, los portaban los lictores, especie de cortejo de los cónsules, estaba compuesto por un hacha envuelta el varas atadas.  Las varas atadas simbolizaban la unión y el hacha la fuerza, de allí la consigna *la unión hace la fuerza*.  De aquí provienen fascículo, haz y fascismo.  Un segundo abordaje es el del latín fascinum, la personificación del falo en un amuleto, que Plinio el Viejo llama *medicus invidiae*, el remedio contra la envidia.  Las vírgenes vestales guardaban este culto.  La mas famosa de estas fué Rea Silvia a la que Marte viola y de allí el embarazo de Rómulo y Remo.
 
 > El ingenuo preguntó a Saborido que sentido tenían los gremios y cofradías sindicales, el filósofo me entrega un fósforo y le pide que lo rompa.  El interlocutor lo hace sin inconvenientes.  Luego le entrega un manojo de veinte y le pide que haga repita la operación.  
 
