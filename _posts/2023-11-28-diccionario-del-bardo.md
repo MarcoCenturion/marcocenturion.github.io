@@ -1053,6 +1053,12 @@ Afortunadamente para la literatura, los éxodos prometen nuevos motivos como los
 
 > Nada obtiveram, era sem jeito, Vadinho desertara para sempre do Carnaval da Bahia. --Dona Flor e Seus Dois Maridos --Jorge Amado.
 
+**Fascinar**  *Lat. fascinare, encantar, hechizar*.  Fascis es un manojo.   Los fasces eran comunes en la simbología de la república romana, los portaban los lictores, especie de cortejo de los cónsules, estaba compuesto por un hacha envuelta el varas atadas.  Las varas atadas simbolizaban la unión y el hacha la fuerza, de allí la consigna *la unión hace la fuerza*.  De aquí provienen fascículo, haz y fascismo. 
+
+> El ingenuo preguntó a Saborido que sentido tenían los gremios y cofradías sindicales, el filósofo me entrega un fósforo y le pide que lo rompa.  El interlocutor lo hace sin inconvenientes.  Luego le entrega un manojo de veinte y le pide que haga repita la operación.  
+
+> Eso es un sindicato. 
+
 **Fascista**  *Adj.*  Que adhiere a una corriente de pensamiento donde solo importa elevar el tono de voz, fingiendo ofuscación, careciendo de importancia el motivo.  Eg. *No puede ser, seis a uno con Bolivia*.  Periódicamente las sociedades recaen en el embrujo de su ridiculez, entonces deja de ser vergonzoso, salen del closet y argumentan a los gritos sus estupideces.  Hasta una nueva masacre de inocentes a los que se culpó de todos los males del mundo y se vuelve al casillero uno. 
 
 > La historia ocurre dos veces: la primera vez como una gran tragedia y la segunda como una miserable farsa.  --18 de Brumario de Luis Bonaparte.  Karl Marx.
