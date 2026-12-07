@@ -36,4 +36,10 @@ El resto estaba tan borracho que no prestaron atención.  Yo siempre tuve alguna
 
 Se refería a sus compañeros de armas como adictos a jugar al *chupino* en los hangares antes que tomar un riesgo que les ponga una mancha en el legajo y le pinche un ascenso.
 
+Y quíerase o no, solo nos mueve un sentido de pertenencia, de fidelidad a conceptos como la fe, o el equipo de fútbol.  De ahí esa necesidad enfermiza de guardar fidelidad a seres de mierda que nos impusieron un sentido común.  
 
+> Es lógico que bauticemos a los niños.
+
+¿Porqué?
+
+Es por eso mismo que Mesa no cuenta todo lo que sabe, porque contar es blanquear que es un cagón, que nunca se paró de manos y se opuso a tirar gente desde los aviones, mas allá de no tirarlos.  Tampoco dijo donde están las tumbas de los desaparecidos.
