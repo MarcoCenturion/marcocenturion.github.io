@@ -1049,7 +1049,7 @@ Afortunadamente para la literatura, los éxodos prometen nuevos motivos como los
 
 > Esperá que ya van a dragar la provincia.  
 
-**Farra**.  *Ar. فرحة*  Fiesta, jolgorio.  Farah, Feria, de fiesta, de alegría.  Del mismo lugar parecen provenir otros términos del español que llega a nuestros días, todos relacionados con el tiempo de alegría y fiesta.  El filósofo español Antonio Escothado, mencionaba la necesidad de vacaciones tóxicas, como los carnavales, para vestirse con el ropaje que mas nos gusta y terminar como Vadinho de Jorge Amado, con una calabza entre las piernas, vestido de colombina y en brazos de una enfermera que trata de reanimarlo...
+**Farra**.  *Ar. فرحة*  Fiesta, jolgorio.  Farah, Feria, de fiesta, de alegría.  Del mismo lugar parecen provenir otros términos del español que llega a nuestros días, todos relacionados con el tiempo de alegría y fiesta.  El filósofo español Antonio Escothado, mencionaba la necesidad de vacaciones tóxicas, como los carnavales, para vestirse con el ropaje que mas nos gusta y terminar como Vadinho de Jorge Amado, con una calabza entre las piernas, *dotada* de un jocoso mecanismo de aparición sorpresiva a transeuntes ocasionales, que sugiere algo inhumano, debajo de su vestido de colombina, para risas o asombros puritanos, desplomándose a los brazos de una enfermera que trata de reanimarlo...
 
 > Nada obtiveram, era sem jeito, Vadinho desertara para sempre do Carnaval da Bahia. --Dona Flor e Seus Dois Maridos --Jorge Amado.
 
