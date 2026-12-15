@@ -1882,6 +1882,14 @@ Existe otro No, el de la poesía.
 
 > Es delito grave atentar contra el estilo de vida occidental y cristiano.  --Jorge Rafael Videla.  Dictador.  Estos valores parecen abarcar todos los tipos penales del código, parte especial.  Secuesto, extorsión, asesinato, torturas, solo para ocultar un simple y vulgar robo, solo que a gran escala.  
 
+**Olvido**  *Lat. oblitus, ob adelante y livisci oscuro, denso*.   Literalmente una neblina que se antepone a nuestra mirada.  Un duende nos sugiere, a veces en sueños, motivos para el arte, infinidad de significados, emociones, ocurrencias brillantes, que desaparecen inmediatamente, solo por alimentar los *ríos de tinta* del psicoanálisis.  Este, el olvido, es uno de los mas recurrentes y hermosos de las artes. No de otra cosa sino de olvido está hecho el arte, la poesía, el teatro, la música solo buscan que olvidemos momentaneamente el entorno y nos hundamos voluntariamente en el embrujo, en el aura, en esa fracción minúscula de eternidad que deja el autor/a para emoción de otros.  La función terapéutica del olvido es resetear el alma a *valores de fábrica* e intentar continuar con la vida.  Resulta de ello el triunfo sobre esa nada y sobreviene la alegría que sigue al descubrir progresiones familiares en una música supuestamente olvidada, u olores que tran de regreso comidas infantiles y los rostros presentes en esas mesas, o sonrisas que vuelven de la adolescencia o vértigos a miradas sonrojadas y sortijas en calesitas de muchos, muchos años atrás, escondidos en la memoria.  La tecnología nos ha privado de la magia de sorprendernos por la aparición de esa música, accesible volitivamente, antes dependiente del azar.  El olvido tiene una virtud no menor, que no recuerdo pero tiene que ver con quienes nos desearon el mal.
+ 
+> Olvidar lo malo, también es tener memoria.  --Martín Fierro.
+
+> Ya somos el olvido que seremos. --Sonetos Inéditos III.  Jorge Luis Borges.
+
+> Que tiempos estos en que no podemos hacer arte con un árbol porque demasiadas cosas pesa el olvido.  --Bertolt Brechtl.
+
 **Omnívoro**  *Adj.*  Seres para quienes todo es alimento.  *Todos los colectivos los dejan cerca*.  Esta heterogénea categoría incluye al **Homo Sapiens**, el **cerdo**, la **cucaracha** y el **ratón**.  Tal vez, la sola enumeración nos exime de juicios de valor posteriores.  El antropólogo Marvin Harris sugiere que ingerimos conceptos y no alimentos.
 
 **Ojalá**  *Castellano antiguo Oxala, del Ar. hispánico لَوْ شَاءَ اللّٰه (law šá lláh, "si Dios quisiera"), este del árabe لو شاء الله (law-šā’ allāh, "quiera Dios")*  Una de las palabras mas bellas de nuestro idioma tiene su origen en la Andalucía ocupada.  Fue grito de resistencia en los ochenta, su par antagónico hoy es "se dobadon todo"
