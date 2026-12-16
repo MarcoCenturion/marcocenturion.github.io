@@ -1312,4 +1312,57 @@ Dejáme que te acompañe
 Con el llanto sincopado
 De mi corazón
 
-Raul Carnota
+Raul Carnota y Jorge Marzialli
+
+## El Coyuyo y la Tortuga
+
+Yo tengo una flor en coplas
+Para prenderte en el alma
+Se que otro será tu dueño
+Y se también que no lo amas
+
+Y que tu tata te prohibió
+De un trovero enamorarte
+Y, con las alas mojadas
+Cobarde!, vuelo no alzaste
+
+Yo sé que te han elegido
+Cazal y jaula dorada
+
+Podrás casarte sin amor
+Sembrar en tu vientre el llanto
+Sin luz del Sol la cosecha
+Dará frutos muy amargos
+
+Se vive una sola vida
+Caminando hacia la muerte
+
+Estribillo
+Amo el coyuyo* trovador
+Pasa el verano cantando
+Pobrecita la tortuga!
+Vivir triste tantos años
+
+Cuando el vino del olvido
+Busque la macha en mi pecho
+Voy a cantarle a la aurora
+Para que escuches mis versos
+
+Y cuando mires atrás
+Desde la flor de tu ocaso
+Veras que es tarde y es lejos
+Que no regresan los años
+
+Y tu corazón desierto
+No brotarán ilusiones
+
+Y el día del juicio final
+Podré decir que te amado
+Vos no podas decir nada
+Ahogada en angustia y llanto
+
+Se vive una sola vida
+Caminando hacia la muerte
+
+Peteco Carabajal y Pablo Trullenque
+
