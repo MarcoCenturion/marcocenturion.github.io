@@ -14,9 +14,9 @@ lead_text: 'El origen de la cultura occidental.'
 
 Los que habitamos el lado occidental del globo, aceptamos como valedera la historia que da nacimiento a nuestra cultura, allá muchos miles de años antes del nacimiento de un palestino de barba y pelo largo que vino a cambiar el mundo.
 
-Por convención aceptamos que entre *siete y diez mil años* antes del nacimiento de ese lider revolucionario que en honor a la brevedad llamaremos solo **Cristo**; en medio del Mediterraneo, mas precisamente en la isla de Creta, los minoicos mandaron construir un laberinto para encerrar un monstruo que amenazaba su civilización. El **Minotauro**, producto de amores bestiales de esos dioses malvados. Mitad bestia, mitad humano.  Minoicos, minotauro y su rey Minos, parecieran dar nombre a todo. 
+Por convención aceptamos que entre *siete y diez mil años* antes del nacimiento de ese lider revolucionario que en honor a la brevedad llamaremos solo **Cristo**; en medio del Mediterraneo, mas precisamente en la isla de Creta, los minoicos mandaron construir un laberinto para encerrar un monstruo que amenazaba su civilización. El **Minotauro**, producto de algo que hacían los dioses machos alfa cuando una ninfa no les daba cabida, violaciones bestiales.  En este caso Zeus.  De ese nacimiento nace un ser mitad bestia, mitad humano.  Minoicos, minotauro y su rey Minos. 
 
-![Pocho](/imagenes/pocho.jpg)
+![Pocho](/images/pocho.jpg)
 
 Porque bien sabemos, amigos, amigas, las cosas son, realmente son, solo a partir de ser nombradas.
 
