@@ -3,7 +3,7 @@ layout: blog
 title: 'Los Arquetipos'
 date: 2022-04-08 19:41:34
 categories: blog
-tags: Linux
+tags: Teseo Minotauro Ariadna Creta Jüng 
 image: '/images/chedie.jpg'
 lead_text: 'El origen de la cultura occidental.'
 ---
