@@ -194,6 +194,8 @@ Luego de una ligera pausa agrega:
 
 > La guitarra fue árbol y escuchó durante décadas los cantos de los pájaros,  por el frío, o lluvia, el canto de la alegría del nacimiento de los pichones o la tristeza de su partida.  La guitarra no está hecha de madera, está hecha de los cantos de los pájaros.  --Atahualpa Yupanqui.
 
+**Arriverchi** *It. hasta vernos nuevamente*.  Au Revoir en francés.  En español damos por sentado en *nos vemos* como en inglés *see you* que es mas te veo que otra cosa.  Tiene connotaciones de *Ciao* pero el deseo de vuelta a vernos.
+
 **Arroz**  *Ar.  أرز ar-ruzz Gr. ὄρυζα oryza.*  La segunda planta mas cultivada del planeta, inmediatamente por detrás del trigo.  En inglés es rice, en francés es ris y en italiano riso, de donde nos llega risotto.
 
 > Hay dos maneras de cultivar el arroz, en seco, en las pendientes de las montañas o en campos inundados.  Al igual que dos modos de cocción, poco o para el barrio.
