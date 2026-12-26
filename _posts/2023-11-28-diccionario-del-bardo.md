@@ -26,7 +26,7 @@ lead_text: 'Un acercamiento al uso del idioma del centro del país'
 
 > La comprensión de que la vida es absurda, puede que no sea el final sino el comienzo.  Lo absurdo es pecado pero sin Dios.  --Albert Camus.
 
-**Aceituna**  *Ar. الزيتون zaytun, azzayt aceite*.  Este término desplazó el latino olivo.  Extraña, al menos, relación con el mesías, cuyo significado es *el untado en aceite*. Raro.  
+**Aceituna**  *Ar. الزيتون zaytun, azzayt aceite*.  Literalmente, jugo de aceituna.  Extraña, al menos, relación con el mesías, cuyo significado es *el untado en aceite*.  Al menos extraño.  El término aceite vino a desplazar al original latín olivo.   Multitud de idiomas guardan el recuerdo del olivo para nombrar a los aceites, el oil inglés es un ejemplo.  Petroleo es un derivado de petro oil, aceite de piedras.  Presente en las escrituras ya en el Génesis.  Tan importante a lo largo de la historia, que la diosa Atenea tenía a cargo la protección de los olivos en la antigua hélade y no un dios subalterno.
 
 **Acelga**  *Gr. σικελή sikele.  Ar. silqah*.  El español toma este sustantivo del árabe hispánico *assílqa*, durante el milenio de ocupación andalusí.  Este a su vez proviene del árabe, que a su vez lo toma del griego, que significa *siciliana* por suponer estos que el noble vegetal provenía de la isla del Etna y la Medusa.  Tan curioso como rico derrotero histórico, no termina para nada ahí.  El siglo XXI, observa su llegada a las cuevas de la city, donde se lo utiliza para referirse, cripticamente, al dólar paralelo en **negro**, que, por motivos desconocidos, se lo apoda **blue**, a efectos de suavizar su carácter ilegal, colores que nada tienen que ver con el **verde** flúo de este vegetal o la isla de Sicilia con su alegre degradé de **grises**, **azules** y **amarillos**, que nos entrega un complejo mapa de colores.  Evoluciona a lo largo de los siglos para llegar al saludo coloquial, que nos hace dudar sobre el futuro de la especie.
 
@@ -194,7 +194,7 @@ Luego de una ligera pausa agrega:
 
 > La guitarra fue árbol y escuchó durante décadas los cantos de los pájaros,  por el frío, o lluvia, el canto de la alegría del nacimiento de los pichones o la tristeza de su partida.  La guitarra no está hecha de madera, está hecha de los cantos de los pájaros.  --Atahualpa Yupanqui.
 
-**Arriverchi** *It. hasta vernos nuevamente*.  Au Revoir en francés.  En español damos por sentado en *nos vemos* como en inglés *see you* que es mas te veo que otra cosa.  Tiene connotaciones de *Ciao* pero el deseo de vuelta a vernos.
+**Arriverchi** *It. hasta vernos nuevamente*.  Au Revoir en francés.  En español damos por sentado en *nos vemos* como en inglés *see you* que es mas te veo que otra cosa.  Tiene connotaciones de *Ciao* pero el deseo de vuelta a vernos.  Esta última sirve tanto para el castellano hola como adiós, pero, lo mas interesante es el verdadero origen *sciao vostro*, esclavo tuyo o a tus órdenes.  
 
 **Arroz**  *Ar.  أرز ar-ruzz Gr. ὄρυζα oryza.*  La segunda planta mas cultivada del planeta, inmediatamente por detrás del trigo.  En inglés es rice, en francés es ris y en italiano riso, de donde nos llega risotto.
 
@@ -506,6 +506,8 @@ flowchart LR
 **Catarsis**  *Gr. Katarsis*  Liberar emociones negativas.  En la antigua polis, el teatro cumplía esta función, por ello tenía categoría de política de estado. Los antropólogos deducen la cantidad de habitantes de las ciudades a partir de los asientos en el teatro, puesto que toda la ciudad tenía acceso.  En la misma función se presentaban tragedia y comedia.  Esta última era en muchos casos excesiva en palabrotas, el objeto era obrar de espejo donde el público se viera a si mismo.  
 
 > No se como funcionaba esta docencia en la Grecia antigua, pero una vez fuimos a ver a Pinti y estuvimos tres meses sin poder sacarnos las palabras concha, teta, pajero, culo, pija, cornudo de la boca.  --Jacinto Ruiz, fecundo en ardides.
+
+**Cebada** *Lat. cibata, de cibare alimentar*.  Cibus alimento, de allí también cebo.  Uno de cereales de la tríada alimenticia que garantizaron la supervivencia de las tribus mediterráneas europeas.  La antropología aporta un giro muy interesante sobre este cereal ya que su consumo es de preferencia para el ganado y en el consumo humano se destina a la fabricación de cerveza.  El grado de importancia de esta última, alimenta la hipótesis de la importancia para garantizar la potabilidad del agua, en poblaciones que tenían bastante resuelto el problema de la alimentación.  Las luchas posteriores entre consumidores de vinos contra los de cerveza quedan registrados en las distintas religiones, sobreviviendo hasta la actualidad en la mesa de los asados argentinos.   
 
 **Cénit**  *Ar. السمت samt semt, cumbre*.  Punto del cielo en la vertical del observador.  Existe una curiosa fábula originada en cierto error de interpretación por parte de los copistas, esos seres que parecen salidos de la película *El Nombre de la Rosa*.  La grafía antigua confundía **m** con **ni**, coincidente con la época en que la **i** carecía del punto que oficia de adorno de allí que *semt* termine en *cenit*.  En aquellas abadías y monasterios donde se transcribió todo el saber proveniente de los pueblos árabes, que nos legaron entre otros a Aristóteles, que fue prolijamente incendiado por el cristianismo, por hereje.
 
