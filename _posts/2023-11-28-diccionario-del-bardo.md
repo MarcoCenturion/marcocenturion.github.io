@@ -5,7 +5,7 @@ date: 2026-07-28 19:41:34
 categories: humor idioma militares blog
 tags: Diccionario Bestiario Lengua Historia etimología
 image: '/images/dic.png'
-lead_text: 'Curiosidades del idioma utilizado en la Gorilósfera'
+lead_text: 'Curiosidades del idioma utilizado por las poblaciones proto humanoides de la gorilósfera'
 ---
 
 ## A
